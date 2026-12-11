@@ -1,28 +1,68 @@
 {
-  "date": "2026-10-06",
-  "date_label": "Mardi 6 octobre 2026",
-  "composite": 544.87,
-  "composite_change": 1.06,
-  "brvm30": 263.93,
-  "brvm30_change": 1.08,
-  "hausses": 18,
-  "baisses": 20,
-  "inchangees": 8,
-  "volume_fcfa": 2459206573,
+  "date": "2026-12-10",
+  "date_label": "Jeudi 10 décembre 2026",
+  "composite": 483.73,
+  "composite_change": -0.52,
+  "brvm30": 234.97,
+  "brvm30_change": -0.55,
+  "hausses": 14,
+  "baisses": 17,
+  "inchangees": 15,
+  "volume_fcfa": 2357059320,
   "top_hausses": [
-    {"code": "ORAC", "pct": 7.49, "cloture": 21390},
-    {"code": "PRSC", "pct": 7.4, "cloture": 4135},
-    {"code": "FTSC", "pct": 6.76, "cloture": 1975},
-    {"code": "CFAC", "pct": 5.14, "cloture": 1535},
-    {"code": "BNBC", "pct": 4.97, "cloture": 1900}
+    {
+      "code": "SDCC",
+      "pct": 7.13,
+      "cloture": 11195
+    },
+    {
+      "code": "CFAC",
+      "pct": 4.6,
+      "cloture": 1250
+    },
+    {
+      "code": "SIVC",
+      "pct": 3.33,
+      "cloture": 1550
+    },
+    {
+      "code": "ETIT",
+      "pct": 2,
+      "cloture": 51
+    },
+    {
+      "code": "SIBC",
+      "pct": 1.95,
+      "cloture": 7595
+    }
   ],
   "top_baisses": [
-    {"code": "SMBC", "pct": -5.85, "cloture": 16000},
-    {"code": "NSBC", "pct": -4.98, "cloture": 21000},
-    {"code": "STAC", "pct": -4.55, "cloture": 2100},
-    {"code": "CIEC", "pct": -3.13, "cloture": 6200},
-    {"code": "SDSC", "pct": -1.47, "cloture": 3015}
+    {
+      "code": "ABJC",
+      "pct": -7.34,
+      "cloture": 2400
+    },
+    {
+      "code": "NTLC",
+      "pct": -4.33,
+      "cloture": 12150
+    },
+    {
+      "code": "PRSC",
+      "pct": -3.95,
+      "cloture": 3650
+    },
+    {
+      "code": "PALC",
+      "pct": -2.53,
+      "cloture": 7310
+    },
+    {
+      "code": "SNTS",
+      "pct": -2.13,
+      "cloture": 3905
+    }
   ],
-  "source": "Bulletin Officiel de la Cote BRVM du 06/10/2026, recoupé avec brvm.org et brvmscreener.com",
-  "updated_at": "2026-10-07T00:00:00Z"
+  "source": "BOC officiel BRVM (bfin.brvm.org) + brvm.org/fr/resume + fluxbourse.com, séance du 10/12/2026",
+  "updated_at": "2026-12-11T21:15:50Z"
 }
